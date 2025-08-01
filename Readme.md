@@ -39,15 +39,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=maheshkumar&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maheshkumar&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" width="48%" alt="Top Languages" />
-</p>
-
----
-
 ## 🧠 Currently Learning
 
 - 🎯 GitOps and Service Mesh (Istio / Linkerd)
